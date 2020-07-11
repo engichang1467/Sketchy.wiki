@@ -2,7 +2,7 @@
 
 Our user database consists of 3 entities, which include the username (primary key), password, and admin(True/False)
 
-![](img/UserDB.png)
+[[https://github.com/engichang1467/Sketchy/blob/master/databaseModel/img/UserDB.png]]
 
 The schema will look something like this in SQL
 
