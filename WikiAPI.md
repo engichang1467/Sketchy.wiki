@@ -2,9 +2,9 @@
 
 ## To get the definition
 
-First, we need to fetch the API, and convert it to JSON
+First, we need to fetch the API and convert it to JSON
 
-(WARNING: the url that fetch the definition is very different from the url for the links, so we need to keep both of them)
+(WARNING: the URL that fetches the definition is very different from the URL for the links, so we need to keep both of those links)
 ```javascript
 var word = 'apple'
 const fetchFromAPI = await fetch(`https://en.wikipedia.org/w/api.php?action=query&list=search&prop=info&inprop=url&utf8=&format=json&origin=*&srlimit=20&srsearch=${word}`)
@@ -66,7 +66,7 @@ Once you do that, You should get the result like below
 
 ## To get the link
 
-First, we need to fetch the API, and convert it to JSON
+First, we need to fetch the API and convert it to JSON
 ```javascript
 var word = 'apple'
 const fetchFromAPI = await fetch(`https://en.wikipedia.org/w/api.php?action=opensearch&format=json&search=${word}`)
@@ -119,7 +119,7 @@ You will see a list like this
 
 Now, we want the wiki link of the word, which we can find it on the first link from the link array
 
-To locate that, we need to go to the fourth element of the array (the link array), and pick the first element from that array.
+To locate that, we need to go to the fourth element of the array (the link array) and pick the first element from that array.
 
 ```javascript
     var link = convertToJSON[3][0]
