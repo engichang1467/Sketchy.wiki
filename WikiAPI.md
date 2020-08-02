@@ -2,7 +2,7 @@
 
 ## To get the definition
 
-First, we need to fetch the API and convert it to JSON
+First, we need to fetch the API and convert it to JSON.
 
 (WARNING: the URL that fetches the definition is very different from the URL for the links, so we need to keep both of those links)
 ```javascript
@@ -11,7 +11,7 @@ const fetchFromAPI = await fetch(`https://en.wikipedia.org/w/api.php?action=quer
 const convertToJSON = await fetchFromAPI.json()
 ```
 
-You will see an object in JSON format like this
+You will see an object in JSON format like the example below.
 ```bash
 >> console.log(convertToJSON)
 {
@@ -58,7 +58,7 @@ To locate that, we need to go into the ```query``` object, and then go into the 
 const definition = convertToJSON['query']['search'][0]['snippet']
 ```
 
-Once you do that, You should get the result like below
+Once you do that, You should get the result like the one below.
 ```bash
 >> console.log(definition)
 "An <span class='searchmatch'>apple</span> is an edible fruit produced by an <span class='searchmatch'>apple</span> tree (Malus domestica). <span class='searchmatch'>Apple</span> trees are cultivated worldwide and are the most widely grown species in"
@@ -66,14 +66,14 @@ Once you do that, You should get the result like below
 
 ## To get the link
 
-First, we need to fetch the API and convert it to JSON
+First, we need to fetch the API and convert it to JSON.
 ```javascript
 var word = 'apple'
 const fetchFromAPI = await fetch(`https://en.wikipedia.org/w/api.php?action=opensearch&format=json&search=${word}`)
 const convertToJSON = await fetchFromAPI.json()
 ```
 
-You will see a list like this
+You will see a list like the one below.
 ```bash
 >> console.log(convertToJSON)
 [
@@ -117,7 +117,7 @@ You will see a list like this
 ]
 ```
 
-Now, we want the wiki link of the word, which we can find it on the first link from the link array
+Now, we want the wiki link of the word, which we can find it on the first link from the link array.
 
 To locate that, we need to go to the fourth element of the array (the link array) and pick the first element from that array.
 
