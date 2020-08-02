@@ -3,6 +3,7 @@
 ## To get the definition
 
 First, we need to fetch the API, and convert it to JSON
+
 (WARNING: the url that fetch the definition is very different from the url for the links, so we need to keep both of them)
 ```javascript
 var word = 'apple'
