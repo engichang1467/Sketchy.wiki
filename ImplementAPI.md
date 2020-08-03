@@ -126,4 +126,6 @@ https://en.wikipedia.org/wiki/Apple
 
 ## To find out more
 
+[Web Scraped Google Dictionary API](https://stackoverflow.com/questions/22740789/how-to-use-to-google-dictionary-as-an-api)
+
 [How to build a Wikipedia Search App with JavaScript (ES6)](https://freshman.tech/wikipedia-javascript/)
